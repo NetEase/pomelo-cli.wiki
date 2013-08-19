@@ -1,6 +1,3 @@
-pomelo-cli man page  
-========  
-
 # Commands list  
 
 - [quit](https://github.com/NetEase/pomelo-cli/wiki/pomelo-cli-man-page#quit)  
@@ -28,24 +25,24 @@ note: be carefull to use this command
 exec script files  
 example: exec {filepath}  
 filepath can be relative path to your pomelo-cli pwd path  
-```  
+```
 example : exec xxx.js  
-```  
+```
 equals to : exec pwd/xxx.js  
 filepath also can be absolute with '/' ahead  
-```  
+```
 example : exec /home/user/xxx.js  
-```  
+```
 
 # Get
 equal to app.get(key)  
-```   
+``` 
 example: get {key}  
 ```
 
 # Set
 equal to app.set(key, value)  
-```   
+```
 example: set {key} {value}  
 ```
 note: value must be string  
@@ -61,7 +58,9 @@ example: add host=127.0.0.1 port=3152 serverType=connector id=connector-server-3
 # Stop
 stop server. takes serverId as argument    
 stop {serverId}  
+```
 example: stop area-server-1  
+```
 
 # Show  
 show infos like : servers, connections  
