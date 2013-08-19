@@ -33,6 +33,25 @@ filepath also can be absolute with '/' ahead
 ```
 example : exec /home/user/xxx.js  
 ```
+script file is executed through [**vm**](http://nodejs.org/api/vm.html)  
+vm context is   
+```
+var context = {
+  app: this.app,
+  require: require,
+  os: require('os'),
+  fs: require('fs'),
+  process: process,
+  util: util
+};
+```
+execute result is returned through **result** param  
+so in script files you should use **result** to get the return value  
+
+```
+var cpus = os.cpus();
+result = util.inspect(cpus,true,null);
+```
 
 # Get
 equal to app.get(key)  
@@ -45,7 +64,7 @@ equal to app.set(key, value)
 ```
 example: set {key} {value}  
 ```
-note: value must be string  
+note: value must be string or simple value   
 
 # Add  
 add server to pomelo clusters  
