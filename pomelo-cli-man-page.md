@@ -39,8 +39,8 @@ vm context is
 var context = {
   app: this.app,
   require: require,
-  os: require('os'),
-  fs: require('fs'),
+  os: require("os"),
+  fs: require("fs"),
   process: process,
   util: util
 };
@@ -48,6 +48,7 @@ var context = {
 execute result is returned through **result** param  
 so in script files you should use **result** to get the return value  
 
+getCPUs.js
 ```
 var cpus = os.cpus();
 result = util.inspect(cpus,true,null);
