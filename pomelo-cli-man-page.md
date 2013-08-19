@@ -3,18 +3,18 @@ pomelo-cli man page
 
 # Commands list  
 
-- [quit](#quit)  
-- [kill](#kill)  
-- [exec](#exec)  
-- [get](#get)  
-- [set](#set)  
-- [add](#add)  
-- [stop](#stop)  
-- [show](#show)  
-- [use](#use)  
-- [enable](#enable)  
-- [disable](#disable)  
-- [dump](#dump)  
+- [quit](https://github.com/NetEase/pomelo-cli/wiki/pomelo-cli-man-page#quit)  
+- [kill](https://github.com/NetEase/pomelo-cli/wiki/pomelo-cli-man-page#kill)  
+- [exec](https://github.com/NetEase/pomelo-cli/wiki/pomelo-cli-man-page#exec)  
+- [get](https://github.com/NetEase/pomelo-cli/wiki/pomelo-cli-man-page#get)  
+- [set](https://github.com/NetEase/pomelo-cli/wiki/pomelo-cli-man-page#set)  
+- [add](https://github.com/NetEase/pomelo-cli/wiki/pomelo-cli-man-page#add)  
+- [stop](https://github.com/NetEase/pomelo-cli/wiki/pomelo-cli-man-page#stop)  
+- [show](https://github.com/NetEase/pomelo-cli/wiki/pomelo-cli-man-page#show)  
+- [use](https://github.com/NetEase/pomelo-cli/wiki/pomelo-cli-man-page#use)  
+- [enable](https://github.com/NetEase/pomelo-cli/wiki/pomelo-cli-man-page#enable)  
+- [disable](https://github.com/NetEase/pomelo-cli/wiki/pomelo-cli-man-page#disable)  
+- [dump](https://github.com/NetEase/pomelo-cli/wiki/pomelo-cli-man-page#dump)  
 
 # Quit
 type **quit** and you can quit pomelo-cli  
