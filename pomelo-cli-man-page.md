@@ -28,25 +28,35 @@ note: be carefull to use this command
 exec script files  
 example: exec {filepath}  
 filepath can be relative path to your pomelo-cli pwd path  
+```  
 example : exec xxx.js  
+```  
 equals to : exec pwd/xxx.js  
 filepath also can be absolute with '/' ahead  
+```  
 example : exec /home/user/xxx.js  
+```  
 
 # Get
 equal to app.get(key)  
+```   
 example: get {key}  
+```
 
 # Set
 equal to app.set(key, value)  
+```   
 example: set {key} {value}  
+```
 note: value must be string  
 
 # Add  
 add server to pomelo clusters  
 add args are key=value from servers.json config files  
+```
 example: add host=127.0.0.1 port=3451 serverType=chat id=chat-server-2  
 example: add host=127.0.0.1 port=3152 serverType=connector id=connector-server-3 clientPort=3012 frontend=true  
+```
 
 # Stop
 stop server. takes serverId as argument    
@@ -57,40 +67,52 @@ example: stop area-server-1
 show infos like : servers, connections  
 you can show following informations:  
 servers, connections, logins, modules, status, proxy, handler, components, settings  
+```
 example: show servers  
 example: show connections  
 example: show proxy  
 example: show handler  
 example: show logins  
+```
 
 # Use
 use another server. takes serverId|all as argument  
 use {serverId|all}  
 then you will switch to serverId|all context  
 your command will be applied to serverId|all server  
+```
 example: use area-server-1  
 example: use all  
+```
 
 # Enable
 enable an admin console module or enable app settings  
 enable module {moduleId}  
 enable app {settings}  
+```
 example: enable module systemInfo  
 example: enable app systemMonitor  
+```
 
 # Disable
 disable an admin console module or disable app settings  
 disable module {moduleId}  
 disable app {settings}  
+```
 example: disable module systemInfo  
 example: disable app systemMonitor  
+```
 
 # Dump
 make a dump of the V8 heap and cpu for later inspection  
 dump cpu|memory {filepath} [times] [--force]  
 times is the number of cpu dump costs in seconds  
+```
 example: dump cpu /home/xxx/test 5  
 example: dump memory /home/xxx/test  
+```
 note: you can add --force to write dump file if file existed  
+```
 example: dump cpu /home/xxx/test 5 --force  
 example: dump memory /home/xxx/test --force  
+```
