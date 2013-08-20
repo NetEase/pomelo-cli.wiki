@@ -1,1 +1,1 @@
-Welcome to the pomelo-cli wiki!
+[commands wiki](https://github.com/NetEase/pomelo-cli/wiki/pomelo-cli-man-page)
