@@ -19,7 +19,7 @@ type **quit** and you can quit pomelo-cli
 # Kill
 kill all servers   
 example: **kill**  
-note: be carefull to use this command  
+**note**: be carefull to use this command  
 
 # Exec
 exec script files  
@@ -65,7 +65,7 @@ equal to app.set(key, value)
 ```
 example: set {key} {value}  
 ```
-note: value must be string or simple value   
+**note**: value must be string or simple value   
 
 # Add  
 add server to pomelo clusters  
@@ -74,6 +74,7 @@ add args are key=value from servers.json config files
 example: add host=127.0.0.1 port=3451 serverType=chat id=chat-server-2  
 example: add host=127.0.0.1 port=3152 serverType=connector id=connector-server-3 clientPort=3012 frontend=true  
 ```
+**note**: be careful to add server using right full args, otherwise the server will run in bad mode     
 
 # Stop
 stop server. takes serverId as argument    
@@ -130,8 +131,19 @@ times is the number of cpu dump costs in seconds
 example: dump cpu /home/xxx/test 5  
 example: dump memory /home/xxx/test  
 ```
-note: you can add --force to write dump file if file existed  
+**note**: you can add --force to write dump file if file existed  
 ```
 example: dump cpu /home/xxx/test 5 --force  
 example: dump memory /home/xxx/test --force  
 ```
+### Inspecting the snapshot  
+
+Open [Google Chrome](https://www.google.com/intl/en/chrome/browser/) and press F12 to open the developer toolbar.  
+
+Go to the `Profiles` tab, right-click in the tab pane and select
+`Load profile...`.
+
+Select the dump file and click `Open`.  You can now inspect the heap snapshot
+at your leisure.
+
+for more infos about dump you can visit [ndump](https://github.com/piaohai/ndump)  
