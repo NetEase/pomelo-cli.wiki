@@ -28,13 +28,15 @@ example: use all
 type **quit** and you can quit pomelo-cli  
 
 # Kill
-kill all servers   
+kill all servers  
+``` 
 example: **kill**  
+```
 **note**: be carefull to use this command  
 
 # Exec
 exec script files  
-example: exec {filepath}  
+exec {filepath}  
 filepath can be relative path to your pomelo-cli pwd path  
 ```
 example : exec xxx.js  
@@ -67,15 +69,12 @@ result = util.inspect(cpus,true,null);
 
 # Get
 equal to app.get(key)  
-``` 
-example: get {key}  
-```
+get {key}  
 
 # Set
 equal to app.set(key, value)  
-```
-example: set {key} {value}  
-```
+set {key} {value}  
+
 **note**: value must be string or simple value   
 
 # Add  
